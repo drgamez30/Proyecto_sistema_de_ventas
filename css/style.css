@@ -1,0 +1,474 @@
+/* ===================== RESET ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* ===================== INDEX (PANEL PRINCIPAL) ===================== */
+
+.contenedor-principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* SOLO afecta index */
+}
+
+.panel {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 320px;
+}
+
+.panel h1 {
+    margin-bottom: 10px;
+}
+
+.panel p {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+/* Imagen controlada */
+.imagen-panel {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto;
+}
+
+/* Botones tipo POS */
+.botones {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.botones button {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 8px;
+}
+
+/* ===================== GENERALES (OTRAS PÁGINAS) ===================== */
+
+h1 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+h2 {
+    margin: 15px 0;
+}
+
+/* CONTENEDOR GENERAL */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* BARRA SUPERIOR */
+.top-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* INPUTS */
+input, select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* BOTONES */
+button {
+    background: #6b4f4f;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #8b6b6b;
+}
+
+/* ===================== GRID PRODUCTOS ===================== */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+/* TARJETAS UNIFORMES */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    height: 230px; /* 👈 CLAVE: todas iguales */
+}
+
+/* CONTENIDO */
+.card h3 {
+    font-size: 16px;
+    min-height: 40px; /* 👈 evita que unas crezcan más */
+}
+
+.card p {
+    font-size: 14px;
+    margin: 3px 0;
+}
+
+/* BOTÓN MÁS ABAJO */
+.card button {
+    margin-top: 15px; /* 👈 separación */
+}
+
+/* CONTROLES DE CANTIDAD */
+.cantidad-control {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.cantidad-control button {
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    font-size: 16px;
+}
+
+.cantidad-control input {
+    width: 50px;
+    text-align: center;
+}
+
+/* ===================== CAJA ===================== */
+
+/* header */
+.header-caja {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 15px 0;
+}
+
+.header-caja img {
+    width: 50px;
+    height: 50px;
+}
+
+.header-caja h1 {
+    font-size: 42px;
+    margin: 0;
+}
+
+/* layout principal */
+.caja-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    width: 95%;
+    margin: auto;
+}
+
+/* columnas */
+.columna {
+    width: 50%;
+}
+
+/* títulos */
+.columna h2 {
+    margin-bottom: 8px;
+}
+
+/* contenedor productos */
+#productos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    min-height: 300px;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* tarjetas productos */
+.card-caja {
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    height: 160px;
+}
+
+/* estados */
+.stock-ok {
+    color: green;
+    font-size: 13px;
+}
+
+.sin-stock {
+    color: red;
+    font-size: 13px;
+}
+
+/* botones agrupados */
+.acciones {
+    display: flex;
+    gap: 5px;
+}
+
+/* botón agregar */
+.btn-agregar {
+    flex: 1;
+}
+
+/* botón eliminar producto */
+.btn-eliminar-producto {
+    flex: 1;
+    background: #c0392b;
+    color: white;
+    border: none;
+}
+
+.btn-eliminar-producto:hover {
+    background: #e74c3c;
+}
+
+/* carrito */
+.carrito {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    min-height: 300px;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* lista carrito */
+.carrito ul {
+    list-style: none;
+}
+
+.carrito li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 5px;
+}
+
+/* botón eliminar carrito */
+.btn-eliminar {
+    background: red;
+    color: white;
+    border: none;
+    padding: 2px 6px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* total */
+.total {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* botón confirmar */
+.btn-confirmar {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    background: green;
+    color: white;
+    border-radius: 6px;
+}
+
+.acciones {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.acciones button {
+    width: 50%;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* VENTAS */
+
+.titulo-ventas {
+    text-align: center;
+    margin: 15px 0;
+}
+
+#ventas {
+    width: 90%;
+    margin: auto;
+}
+
+/* tarjeta tipo factura */
+.factura {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+
+.factura:hover {
+    transform: scale(1.01);
+}
+
+/* info */
+.factura-info {
+    display: flex;
+    flex-direction: column;
+}
+
+/* acciones */
+.factura-acciones {
+    display: flex;
+    gap: 5px;
+}
+
+/* botones */
+.btn-eliminar {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-editar {
+    background: orange;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.5);
+}
+
+.modal-contenido {
+    background: white;
+    margin: 5% auto;
+    padding: 20px;
+    width: 400px;
+    border-radius: 10px;
+}
+
+.cerrar {
+    float: right;
+    font-size: 20px;
+    cursor: pointer;
+}
+/* ===================== RESPONSIVE ===================== */
+
+@media (max-width: 768px) {
+    .caja-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* botón inicio */
+.btn-inicio {
+    display: inline-block;
+    margin: 10px 0 0 15px;
+    padding: 8px 12px;
+    background: #6b4f4f;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.btn-inicio:hover {
+    background: #8b6b6b;
+}
+
+/* FACTURA EDITAR */
+
+.factura-editar {
+    width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.factura-editar table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.factura-editar th,
+.factura-editar td {
+    border-bottom: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+.factura-editar input {
+    width: 60px;
+    text-align: center;
+}

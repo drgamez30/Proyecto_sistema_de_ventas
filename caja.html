@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Caja</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="header-caja">
+    <a href="index.html" class="btn-inicio">← Inicio</a>
+    <img src="https://cdn-icons-png.flaticon.com/512/263/263142.png">
+    <h1>Caja</h1>
+</div>
+
+<div class="caja-container">
+
+    <!-- IZQUIERDA -->
+    <div class="columna">
+        <h2>Productos Disponibles</h2>
+        <div id="productos"></div>
+    </div>
+
+    <!-- DERECHA -->
+    <div class="columna">
+        <h2>Carrito</h2>
+        <div class="carrito">
+            <ul id="carrito"></ul>
+            <p id="total" class="total"></p>
+            <button class="btn-confirmar" onclick="confirmarVenta()">Confirmar Venta</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="js/caja.js"></script>
+
+</body>
+</html>

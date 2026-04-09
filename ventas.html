@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Ventas</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a href="index.html" class="btn-inicio">← Inicio</a>
+
+<h1 class="titulo-ventas">Historial de Ventas</h1>
+
+<div class="container">
+    <div id="ventas"></div>
+</div>
+
+<!-- MODAL FACTURA -->
+<div id="modalFactura" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal()">&times;</span>
+        <div id="detalleFactura"></div>
+    </div>
+</div>
+
+<script src="js/ventas.js"></script>
+
+</body>
+</html>
